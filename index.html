@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum - Elian Uriel Ríos Villarreal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+        }
+
+        .left-column {
+            width: 35%;
+            background: linear-gradient(to bottom, #2c3e50, #1a2530);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid #fff;
+            object-fit: cover;
+            margin-bottom: 15px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .name {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+            color: white;
+        }
+
+        .title {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            color: #ecf0f1;
+        }
+
+        .right-column {
+            width: 65%;
+            padding: 30px;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #2c3e50;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .left-column h3 {
+            color: white;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .about p {
+            text-align: justify;
+            color: #7f8c8d;
+        }
+
+        .contact-info {
+            margin-top: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .contact-item i {
+            margin-right: 12px;
+            color: #ecf0f1;
+            width: 20px;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        .contact-text {
+            font-size: 0.95rem;
+        }
+
+        .skills {
+            margin-top: 10px;
+        }
+
+        .skill-item {
+            margin-bottom: 12px;
+        }
+
+        .skill-name {
+            margin-bottom: 5px;
+            color: #ecf0f1;
+            font-size: 0.95rem;
+        }
+
+        .skill-bar {
+            height: 6px;
+            background-color: #34495e;
+            border-radius: 3px;
+        }
+
+        .skill-level {
+            height: 100%;
+            background-color: #ecf0f1;
+            border-radius: 3px;
+        }
+
+        .education-item,
+        .experience-item {
+            margin-bottom: 20px;
+            position: relative;
+            padding-left: 20px;
+            border-left: 2px solid #2c3e50;
+            margin-left: 10px;
+        }
+
+        .education-item:before,
+        .experience-item:before {
+            content: '';
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #2c3e50;
+            left: -7px;
+            top: 5px;
+        }
+
+        .education-item h4,
+        .experience-item h4 {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        .education-item p,
+        .experience-item p {
+            margin: 5px 0;
+            font-size: 0.95rem;
+        }
+
+        .education-item .date,
+        .experience-item .date {
+            color: #7f8c8d;
+            font-style: italic;
+            font-size: 0.9rem;
+        }
+
+        .experience-item .description {
+            margin-top: 8px;
+            text-align: justify;
+            color: #555;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .left-column,
+            .right-column {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="left-column">
+            <img src="c:\Users\Uriel\Downloads\WhatsApp Image 2025-09-12 at 9.02.15 AM.jpeg"
+                alt="Foto de Elian Uriel Ríos Villarreal" class="profile-pic">
+            <h1 class="name">Elian Uriel Ríos Villarreal</h1>
+            <h2 class="title">Supervisor</h2>
+
+            <div class="section">
+                <h3>Contacto</h3>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span class="contact-text">(54) 3541 608864</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span class="contact-text">eurios@ipetym84.com.ar</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-globe"></i>
+                        <span class="contact-text">www.elianrios.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span class="contact-text">Tanti, Córdoba, Argentina</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>Habilidades</h3>
+                <div class="skills">
+                    <div class="skill-item">
+                        <div class="skill-name">Liderazgo</div>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 20%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Oralidad</div>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 35%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Compromiso con la empresa</div>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Resolución de problemas</div>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 70%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Correcciones de problemas en la empresa</div>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 65%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">Trabajo en equipo</div>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <div class="section">
+                <h3>Acerca de mí</h3>
+                <div class="about">
+                    <p>Soy una persona versátil, atenta y proactiva, con iniciativa constante para aprender y
+                        desarrollar
+                        nuevas tareas.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>Experiencia Laboral</h3>
+                <div class="experience-item">
+                    <h4>Supervisor de la empresa Cronos</h4>
+                    <p>Empresa dedicada a hacer sensores de corriente e implementarlos </p>
+                    <p class="date">2025 - Presente</p>
+                    <p class="description">Supervisión de 5 trabajadores, optimización de procesos que se hagan en la
+                        empresa.</p>
+                </div>
+                <div class="experience-item">
+                    <h4>IPETyM84</h4>
+                    <p>En proceso</p>
+                    <p class="date">2020 - 2025</p>
+                    <p class="description">Estoy en 6to año en una escuela técnica en Electrónica.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
